@@ -10,8 +10,8 @@ PNG cut-outs look best because the three photos overlap each other.
 """
 
 PROFILE = {
-    "name": "Francis",
-    "full_name": "Francis G. Poliran",
+    "name": "Angelyn",
+    "full_name": "Angelyn Eldo",
     "title": "Portfolio",
     "email": "francispoliran437@gmail.com",
     "github_url": "https://github.com/renceCoding/portfolio-project.git",
